@@ -1,1 +1,11 @@
-
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:0 0% 4%;--surface:0 0% 8%;--text:0 0% 96%;--muted:0 0% 53%;--stroke:0 0% 12%;--accent:0 0% 96%;--font-body:'Inter',sans-serif;--font-display:'Instrument Serif',serif;color-scheme:dark}
+body{@apply bg-bg text-text-primary font-body;}
+.font-display{font-style:italic}
+.accent-gradient{background:linear-gradient(90deg,#89AACC,#4E85BF)}
+.animate-scroll-down{animation:scroll-down 1.5s ease-in-out infinite}
+.animate-role-fade-in{animation:role-fade-in .4s ease-out}
+.animate-gradient{background-size:200% 200%;animation:gradient-shift 6s ease infinite}
+@keyframes scroll-down{from{transform:translateY(-100%)}to{transform:translateY(200%)}}
+@keyframes role-fade-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes gradient-shift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
